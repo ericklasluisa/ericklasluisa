@@ -1,16 +1,51 @@
-<h1 align="center">Hola 👋, Soy Erick Lasluisa</h1>
-<h3 align="center">Soy un estudiante de Ingeniería de Software, apasionado por el desarrollo web, desde Quito - Ecuador</h3>
+<h3 align="center">Software Engineer from Quito, Ecuador 🇪🇨</h3>
 
-- 🔭 Actualmente estoy Trabajando en un [Sistema de Punto de Venta](https://github.com/ericklasluisa/sistema-POS-Look)
-
-- 🌱 Actualmente estoy aprendiendo **Astro, NestJS**
-
-- 📫 ¿Como contactarme? **erickl1709@gmail.com**
-
-<h3 align="left">Contactame:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/ericklasluisa/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/ericklasluisa/" height="30" width="40" /></a>
+<p align="center">
+  I build backend services and full-stack web apps — from NestJS/Next.js products to
+  cloud-native Java microservices on Docker, Kubernetes & AWS.
 </p>
 
-<h3 align="left">Lenguajes y Herramientas:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/ericklasluisa/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:erickl1709@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://github.com/ericklasluisa" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
+
+---
+
+### 👋 About me
+
+- 🎓 Software Engineer, graduated from **Universidad de las Fuerzas Armadas ESPE** (Quito, Ecuador)
+- 🏗️ Comfortable across the stack — API design, cloud infrastructure, and frontend delivery
+- 🔭 Currently working with **NestJS, Next.js, and cloud-native Java/Spring Boot microservices**
+- 🤖 Specializing in **applied AI for software products** — LLM integration, RAG, and AI agents
+- 🌱 Leveling up in **system design, distributed systems, and cloud/DevOps architecture** (AWS)
+- 💬 Ask me about **NestJS, Spring Boot, microservices, API design, or generative AI integrations**
+- 📫 Reach me at **erickl1709@gmail.com**
+
+---
+
+### 🛠️ Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,java,python,nestjs,nextjs,react,spring,nodejs,docker,kubernetes,aws,postgres,mongodb,tailwind,git" alt="tech stack icons" />
+</p>
+
+| Category         | Technologies |
+|-------------------|--------------|
+| **Languages**      | TypeScript · JavaScript · Java · Python |
+| **Backend**        | NestJS · Node.js · Spring Boot · Spring Cloud · Django |
+| **Frontend**       | Next.js · React · Tailwind CSS |
+| **Data & Messaging** | PostgreSQL · CockroachDB · MongoDB · RabbitMQ |
+| **Cloud & DevOps**  | Docker · Kubernetes · AWS (EKS, EC2, ECR) · GitHub Actions · SonarQube |
+| **AI / LLMs**       | Generative AI integrations · LangChain · RAG · LLM-powered agents |
+
+---
+
+<p align="center"><i>Thanks for stopping by! 🚀</i></p>
