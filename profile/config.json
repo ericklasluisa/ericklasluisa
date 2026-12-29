@@ -16,8 +16,8 @@
   "about": [
     { "message": "building NestJS, Next.js and Spring Boot microservices", "date": "now" },
     { "message": "system design, distributed systems and AWS", "date": "learning" },
-    { "message": "shipped a CockroachDB and Kubernetes microservices platform", "date": "Dec 2025" },
     { "message": "deployed Encuentro, an event ticketing backend, to AWS EC2", "date": "Aug 2025" },
+    { "message": "got a pull request merged into the Microcks website", "date": "Sep 2024" },
     { "message": "init: joined GitHub, Quito", "date": "2022" }
   ],
   "stack": [
@@ -35,25 +35,24 @@
     { "name": "RabbitMQ", "icon": "rabbitmq" },
     { "name": "Docker", "icon": "docker" },
     { "name": "Kubernetes", "icon": "kubernetes" },
-    { "name": "AWS", "icon": "line:cloud" },
-    { "name": "LangChain", "icon": "langchain" }
+    { "name": "AWS", "icon": "line:cloud" }
   ],
   "projects": [
     {
       "name": "ENCUENTRO-MICROSERVICES",
       "url": "https://github.com/ericklasluisa/ENCUENTRO-MICROSERVICES",
-      "description": "Event ticketing and payments backend with an API gateway, deployed on AWS EC2.",
+      "description": "Event ticketing backend with asynchronous payments over RabbitMQ. Team project.",
       "language": "Java",
       "color": "#b07219",
       "tags": ["spring-cloud", "rabbitmq", "aws"]
     },
     {
-      "name": "boleteria-springboot-microservicios",
-      "url": "https://github.com/ericklasluisa/boleteria-springboot-microservicios",
-      "description": "Publications platform split into services, with a CockroachDB cluster and JWT auth.",
-      "language": "Java",
-      "color": "#b07219",
-      "tags": ["kubernetes", "cockroachdb", "eureka"]
+      "name": "app_delivery",
+      "url": "https://github.com/ericklasluisa/app_delivery",
+      "description": "Delivery app for customers and couriers, with live courier tracking on a map.",
+      "language": "Dart",
+      "color": "#00B4AB",
+      "tags": ["flutter", "firebase", "maps"]
     },
     {
       "name": "WEB-KICHWA",
@@ -61,12 +60,12 @@
       "description": "Community tourism site for the Salasaca Kichwa people of the Ecuadorian Andes.",
       "language": "TypeScript",
       "color": "#3178c6",
-      "tags": ["nextjs", "i18n", "tailwind"]
+      "tags": ["nextjs", "i18n", "gsap"]
     },
     {
       "name": "votaciones-backend",
       "url": "https://github.com/ericklasluisa/votaciones-backend",
-      "description": "Election API covering candidates, parties, polling places and votes.",
+      "description": "API that simulates election tallies per polling station in Ecuador. Team project.",
       "language": "TypeScript",
       "color": "#3178c6",
       "tags": ["nestjs", "docker", "rest-api"]
