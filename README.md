@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About: building NestJS, Next.js and Spring Boot microservices (today); learning system design, distributed systems and AWS (this week); shipped a CockroachDB and Kubernetes microservices platform (Dec 2025); deployed Encuentro, an event ticketing backend, to AWS EC2 (Aug 2025); init: joined GitHub, Quito (2022)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About: building NestJS, Next.js and Spring Boot microservices (now); system design, distributed systems and AWS (learning); shipped a CockroachDB and Kubernetes microservices platform (Dec 2025); deployed Encuentro, an event ticketing backend, to AWS EC2 (Aug 2025); init: joined GitHub, Quito (2022)"></picture>
 </p>
 
 <p align="center">

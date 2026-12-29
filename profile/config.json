@@ -14,8 +14,8 @@
     ]
   },
   "about": [
-    { "message": "building NestJS, Next.js and Spring Boot microservices", "date": "today" },
-    { "message": "learning system design, distributed systems and AWS", "date": "this week" },
+    { "message": "building NestJS, Next.js and Spring Boot microservices", "date": "now" },
+    { "message": "system design, distributed systems and AWS", "date": "learning" },
     { "message": "shipped a CockroachDB and Kubernetes microservices platform", "date": "Dec 2025" },
     { "message": "deployed Encuentro, an event ticketing backend, to AWS EC2", "date": "Aug 2025" },
     { "message": "init: joined GitHub, Quito", "date": "2022" }
