@@ -5,20 +5,20 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About: building NestJS, Next.js and Spring Boot microservices (now); system design, distributed systems and AWS (learning); shipped a CockroachDB and Kubernetes microservices platform (Dec 2025); deployed Encuentro, an event ticketing backend, to AWS EC2 (Aug 2025); init: joined GitHub, Quito (2022)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About: building NestJS, Next.js and Spring Boot microservices (now); system design, distributed systems and AWS (learning); deployed Encuentro, an event ticketing backend, to AWS EC2 (Aug 2025); got a pull request merged into the Microcks website (Sep 2024); init: joined GitHub, Quito (2022)"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: TypeScript, JavaScript, Java, Python, NestJS, Next.js, React, Spring Boot, Node.js, PostgreSQL, MongoDB, RabbitMQ, Docker, Kubernetes, AWS, LangChain"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: TypeScript, JavaScript, Java, Python, NestJS, Next.js, React, Spring Boot, Node.js, PostgreSQL, MongoDB, RabbitMQ, Docker, Kubernetes, AWS"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 504 commits, 43 PRs, 0 issues, 0 stars, 52 repos"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: JavaScript 19%, TypeScript 17%, Java 13%, Dart 11%, SCSS 10%, CSS 8%, C# 4%, Other 18%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 364 commits, 39 PRs, 0 issues, 0 stars, 15 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 43%, Java 23%, JavaScript 15%, Dart 12%, CSS 3%, C# 3%, Other 1%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Streak: 1,012 contributions in the last year, current streak 1 day, longest streak 6 days (Jan 26 - Jan 31)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Streak: 1,013 contributions in the last year, current streak 1 day, longest streak 6 days (Jan 26 - Jan 31)"></picture>
 </p>
 
 <p align="center">
@@ -26,13 +26,13 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/ericklasluisa/ENCUENTRO-MICROSERVICES"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="ENCUENTRO-MICROSERVICES: Event ticketing and payments backend with an API gateway, deployed on AWS EC2. Java. spring-cloud, rabbitmq, aws"></picture></a>
-<a href="https://github.com/ericklasluisa/boleteria-springboot-microservicios"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="boleteria-springboot-microservicios: Publications platform split into services, with a CockroachDB cluster and JWT auth. Java. kubernetes, cockroachdb, eureka"></picture></a>
+<a href="https://github.com/ericklasluisa/ENCUENTRO-MICROSERVICES"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="ENCUENTRO-MICROSERVICES: Event ticketing backend with asynchronous payments over RabbitMQ. Team project. Java. spring-cloud, rabbitmq, aws"></picture></a>
+<a href="https://github.com/ericklasluisa/app_delivery"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="app_delivery: Delivery app for customers and couriers, with live courier tracking on a map. Dart. flutter, firebase, maps"></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/ericklasluisa/WEB-KICHWA"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="WEB-KICHWA: Community tourism site for the Salasaca Kichwa people of the Ecuadorian Andes. TypeScript. nextjs, i18n, tailwind"></picture></a>
-<a href="https://github.com/ericklasluisa/votaciones-backend"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="votaciones-backend: Election API covering candidates, parties, polling places and votes. TypeScript. nestjs, docker, rest-api"></picture></a>
+<a href="https://github.com/ericklasluisa/WEB-KICHWA"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="WEB-KICHWA: Community tourism site for the Salasaca Kichwa people of the Ecuadorian Andes. TypeScript. nextjs, i18n, gsap"></picture></a>
+<a href="https://github.com/ericklasluisa/votaciones-backend"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="votaciones-backend: API that simulates election tallies per polling station in Ecuador. Team project. TypeScript. nestjs, docker, rest-api"></picture></a>
 </p>
 
 <p align="center">
