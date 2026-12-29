@@ -1,0 +1,81 @@
+{
+  "username": "ericklasluisa",
+  "name": "ERICK",
+  "role": "Software Engineer building backend services and web apps",
+  "location": "Quito, Ecuador",
+  "avatar": {
+    "file": "avatar.jpg",
+    "crop": { "left": 64, "top": 12, "size": 336 },
+    "outline": [
+      [136, 122], [133, 102], [139, 78], [153, 57], [179, 41], [215, 34], [252, 36], [289, 50], [313, 73],
+      [326, 101], [328, 134], [321, 168], [322, 202], [318, 236], [308, 250], [299, 262], [297, 284],
+      [322, 303], [342, 324], [350, 352], [352, 400], [98, 400], [104, 354], [124, 328], [154, 302],
+      [168, 290], [164, 266], [152, 254], [143, 228], [140, 194], [144, 180]
+    ]
+  },
+  "about": [
+    { "message": "building NestJS, Next.js and Spring Boot microservices", "date": "today" },
+    { "message": "learning system design, distributed systems and AWS", "date": "this week" },
+    { "message": "shipped a CockroachDB and Kubernetes microservices platform", "date": "Dec 2025" },
+    { "message": "deployed Encuentro, an event ticketing backend, to AWS EC2", "date": "Aug 2025" },
+    { "message": "init: joined GitHub, Quito", "date": "2022" }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "Python", "icon": "python" },
+    { "name": "NestJS", "icon": "nestjs" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "React", "icon": "react" },
+    { "name": "Spring Boot", "icon": "springboot" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "RabbitMQ", "icon": "rabbitmq" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Kubernetes", "icon": "kubernetes" },
+    { "name": "AWS", "icon": "line:cloud" },
+    { "name": "LangChain", "icon": "langchain" }
+  ],
+  "projects": [
+    {
+      "name": "ENCUENTRO-MICROSERVICES",
+      "url": "https://github.com/ericklasluisa/ENCUENTRO-MICROSERVICES",
+      "description": "Event ticketing and payments backend with an API gateway, deployed on AWS EC2.",
+      "language": "Java",
+      "color": "#b07219",
+      "tags": ["spring-cloud", "rabbitmq", "aws"]
+    },
+    {
+      "name": "boleteria-springboot-microservicios",
+      "url": "https://github.com/ericklasluisa/boleteria-springboot-microservicios",
+      "description": "Publications platform split into services, with a CockroachDB cluster and JWT auth.",
+      "language": "Java",
+      "color": "#b07219",
+      "tags": ["kubernetes", "cockroachdb", "eureka"]
+    },
+    {
+      "name": "WEB-KICHWA",
+      "url": "https://github.com/ericklasluisa/WEB-KICHWA",
+      "description": "Community tourism site for the Salasaca Kichwa people of the Ecuadorian Andes.",
+      "language": "TypeScript",
+      "color": "#3178c6",
+      "tags": ["nextjs", "i18n", "tailwind"]
+    },
+    {
+      "name": "votaciones-backend",
+      "url": "https://github.com/ericklasluisa/votaciones-backend",
+      "description": "Election API covering candidates, parties, polling places and votes.",
+      "language": "TypeScript",
+      "color": "#3178c6",
+      "tags": ["nestjs", "docker", "rest-api"]
+    }
+  ],
+  "links": [
+    { "label": "Portfolio", "url": "https://ericklasluisa.vercel.app", "icon": "line:globe" },
+    { "label": "GitHub", "url": "https://github.com/ericklasluisa", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ericklasluisa/", "icon": "line:linkedin" },
+    { "label": "Email", "url": "mailto:erickl1709@gmail.com", "icon": "line:mail" }
+  ]
+}
