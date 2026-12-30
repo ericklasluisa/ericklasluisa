@@ -20,7 +20,7 @@ const fontFiles = Object.fromEntries(
   await Promise.all(
     [400, 700].map(async (weight) => [
       weight,
-      await readFile(require.resolve(`@fontsource/jetbrains-mono/files/jetbrains-mono-latin-${weight}-normal.woff2`)),
+      await readFile(require.resolve(`@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-${weight}-normal.woff2`)),
     ]),
   ),
 );
@@ -29,7 +29,7 @@ export const esc = (s) =>
   String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 export const num = (n) => Number(n.toFixed(2));
 
-// JetBrains Mono is monospaced: every glyph is 0.6em wide.
+// IBM Plex Mono is monospaced: every glyph is 0.6em wide.
 export const textWidth = (text, size) => [...String(text)].length * size * 0.6;
 
 export function fit(text, size, maxWidth) {
@@ -106,7 +106,7 @@ async function fontFaces(body) {
       .filter(([, chars]) => chars.size)
       .map(async ([weight, chars]) => {
         const font = await subsetFont(fontFiles[weight], [...chars].sort().join(''), { targetFormat: 'woff2' });
-        return `@font-face{font-family:"JBM";font-weight:${weight};src:url(data:font/woff2;base64,${font.toString('base64')}) format("woff2")}`;
+        return `@font-face{font-family:"Plex";font-weight:${weight};src:url(data:font/woff2;base64,${font.toString('base64')}) format("woff2")}`;
       }),
   );
   return faces.join('');
@@ -118,7 +118,7 @@ export async function card({ width, height, theme, title, body, loop = 12, css =
     : '';
   const content = body + label;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" role="img" aria-label="${esc(title)}"><title>${esc(title)}</title><style>${await fontFaces(content)}
-text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-variant-ligatures:none;white-space:pre}.b{font-weight:700}${motion(loop)}${css}
+text{font-family:"Plex",ui-monospace,Menlo,Consolas,monospace;font-variant-ligatures:none;white-space:pre}.b{font-weight:700}${motion(loop)}${css}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="1" y="1" width="${width - 2}" height="${height - 2}" rx="18" fill="${theme.card}" stroke="${theme.border}" stroke-width="2"/>${content}</svg>\n`;
 }
 
