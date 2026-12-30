@@ -268,14 +268,6 @@ export function streak({ data, theme }) {
   };
 }
 
-export function projectsHeading({ config, theme }) {
-  const n = config.projects.length;
-  const trail = Array.from({ length: 12 }, (_, i) =>
-    `<rect class="pop" ${delay(0.1 + i * 0.09)} x="${FULL - 36 - (12 - i) * 20}" y="32" width="16" height="16" rx="4" fill="${theme.levels[1 + Math.floor(i / 3)]}"/>`,
-  ).join('');
-  return { width: FULL, height: 80, title: `Projects: ${n} selected repositories`, body: heading(theme, 'projects', 'git remote -v') + trail };
-}
-
 export const project = (index) => ({ config, theme }) => {
   const p = config.projects[index];
   const lines = wrap(p.description, 19, HALF - 72, 2);

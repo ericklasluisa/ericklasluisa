@@ -22,10 +22,6 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects: 4 selected repositories"></picture>
-</p>
-
-<p align="center">
 <a href="https://github.com/ericklasluisa/ENCUENTRO-MICROSERVICES"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="ENCUENTRO-MICROSERVICES: Event ticketing backend with asynchronous payments over RabbitMQ. Team project. Java. spring-cloud, rabbitmq, aws"></picture></a>
 <a href="https://github.com/ericklasluisa/app_delivery"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="app_delivery: Delivery app for customers and couriers, with live courier tracking on a map. Dart. flutter, firebase, maps"></picture></a>
 </p>
