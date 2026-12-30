@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 364 commits, 39 PRs, 0 issues, 0 stars, 15 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 365 commits, 39 PRs, 0 issues, 0 stars, 15 repos"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 43%, Java 23%, JavaScript 15%, Dart 12%, CSS 3%, C# 3%, Other 1%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Streak: 1,013 contributions in the last year, current streak 1 day, longest streak 6 days (Jan 26 - Jan 31)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Streak: 1,014 contributions in the last year, current streak 1 day, longest streak 6 days (Jan 26 - Jan 31)"></picture>
 </p>
 
 <p align="center">
